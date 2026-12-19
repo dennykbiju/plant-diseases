@@ -1,0 +1,69 @@
+{
+  "numpy_model_test_accuracy": 0.9799796403121819,
+  "torch_model_test_accuracy": 0.9799796403121819,
+  "mistakes": 59,
+  "top_confusions": [
+    {
+      "true": "Tomato Late blight",
+      "predicted": "Potato - Late blight",
+      "count": 6
+    },
+    {
+      "true": "Tomato Early blight",
+      "predicted": "Tomato Target Spot",
+      "count": 5
+    },
+    {
+      "true": "Potato - Late blight",
+      "predicted": "Tomato Late blight",
+      "count": 3
+    },
+    {
+      "true": "Tomato Early blight",
+      "predicted": "Tomato Late blight",
+      "count": 3
+    },
+    {
+      "true": "Tomato Late blight",
+      "predicted": "Tomato Early blight",
+      "count": 3
+    },
+    {
+      "true": "Tomato Spider mites Two spotted spider mite",
+      "predicted": "Tomato Target Spot",
+      "count": 3
+    },
+    {
+      "true": "Tomato Bacterial spot",
+      "predicted": "Tomato Tomato YellowLeaf Curl Virus",
+      "count": 2
+    },
+    {
+      "true": "Tomato Early blight",
+      "predicted": "Potato - Late blight",
+      "count": 2
+    }
+  ],
+  "accuracy_by_similarity_to_closest_training_image": [
+    {
+      "range": "0.00 to 0.80",
+      "images": 1506,
+      "accuracy": 0.9734395750332006
+    },
+    {
+      "range": "0.80 to 0.90",
+      "images": 1283,
+      "accuracy": 0.9867498051441933
+    },
+    {
+      "range": "0.90 to 0.94",
+      "images": 158,
+      "accuracy": 0.9873417721518988
+    },
+    {
+      "range": "0.94 to 1.00",
+      "images": 0,
+      "accuracy": null
+    }
+  ]
+}
